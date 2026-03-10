@@ -1,0 +1,38 @@
+{
+    "name": "psc-acme/manager-billing",
+    "description": "Package manager-billing for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ManagerBilling\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "symfony/http-foundation": "^7.0",
+        "symfony/symfony": "^6.3",
+        "predis/predis": "^2.0",
+        "monolog/monolog": "^3.2.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
